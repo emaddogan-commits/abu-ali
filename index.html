@@ -454,7 +454,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'nav.home': 'الرئيسية', 'nav.entries': 'السجل', 'nav.debts': 'الديون', 'nav.items': 'المخزن', 'nav.settings': 'حسابي',
       'nav.sales': 'مبيعات', 'nav.purchases': 'مشتريات', 'nav.more': 'المزيد',
       'dash.monthSales': 'مبيعات الشهر', 'dash.today': 'مبيعات اليوم', 'dash.invoices': 'فواتير',
-      'dash.credits': 'دفعات مقدمة عند العملاء', 'dash.purchases': 'مشتريات الشهر', 'dash.profit': 'ربح الشهر', 'dash.recv': 'عند العملاء', 'dash.pay': 'للموردين',
+      'dash.credits': 'دفعات مقدمة عند العملاء', 'dash.purchases': 'مشتريات الشهر', 'dash.profit': 'ربح الشهر', 'dash.profitHint': 'ربح الشهر = مبيعات الفواتير − تكلفة البضاعة المباعة − المصاريف. مش صافي الكاش.', 'dash.recv': 'عند العملاء', 'dash.pay': 'للموردين',
       'dash.low': 'فيه {n} صنف خلص من المخزن',
       'dash.lowMin': 'فيه {n} صنف تحت الحد الأدنى', 'dash.lowFew': 'فيه {n} صنف قرب يخلص',
       'dash.quick': 'اعمل إيه؟', 'dash.newSale': 'فاتورة بيع', 'dash.newPurchase': 'فاتورة مشتريات',
@@ -475,7 +475,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'home.recent': 'آخر الحركات', 'home.all': 'الكل',
       'home.noEntries': 'مفيش حركات لسه. اضغط «سجّل وارد» أو «سجّل صادر» وابدأ.',
       'home.owedToYou': 'ليّه (عند الناس)', 'home.youOwe': 'عليّه (عليك)',
-      'home.report': 'تقرير الشهر', 'home.balance': 'الصافي',
+      'home.report': 'تقرير الشهر', 'home.balance': 'صافي الحركة',
       'entries.title': 'السجل', 'entries.sub': 'الفلوس الداخلة والخارجة شهر بشهر',
       'cash.invoicePay': 'دفعة على فاتورة', 'cash.purchasePay': 'دفع لمورد', 'cash.fromDoc': 'من الفاتورة',
       'reports.salesMonth': 'مبيعات الشهر', 'reports.purch': 'مشتريات', 'reports.expenses': 'مصاريف',
@@ -605,7 +605,8 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'debts.kindOwed': 'عند الناس', 'debts.kindOwe': 'عليك',
       'debts.reminder': 'أهلاً {name}، فاكر {amount} {cur} اللي في دفترنا. لو فيه أي لبس قولّي. شكراً.',
       'reports.title': 'تقرير الشهر', 'reports.sub': 'فلوسك رايحة فين',
-      'reports.in': 'الوارد', 'reports.out': 'الصادر', 'reports.net': 'الصافي',
+      'reports.in': 'الوارد', 'reports.out': 'الصادر', 'reports.net': 'صافي الحركة',
+      'reports.netHint': 'صافي الحركة = اللي دخل ناقص اللي خرج من الكاش. مش الربح — الربح تحت في «مكسب وخسارة».',
       'reports.top': 'أكبر بنود الصرف', 'reports.noData': 'مفيش بيانات الشهر ده.',
       'reports.days': 'عدد الحركات',
       'settings.title': 'حسابي',
@@ -631,7 +632,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'nav.home': 'Home', 'nav.entries': 'Entries', 'nav.debts': 'Debts', 'nav.items': 'Stock', 'nav.settings': 'Account',
       'nav.sales': 'Sales', 'nav.purchases': 'Purchases', 'nav.more': 'More',
       'dash.monthSales': 'Sales this month', 'dash.today': 'Today', 'dash.invoices': 'Invoices',
-      'dash.credits': 'Prepaid by customers', 'dash.purchases': 'Purchases this month', 'dash.profit': 'Profit this month', 'dash.recv': 'Due from customers', 'dash.pay': 'Due to suppliers',
+      'dash.credits': 'Prepaid by customers', 'dash.purchases': 'Purchases this month', 'dash.profit': 'Profit this month', 'dash.profitHint': 'Profit = invoiced sales − cost of goods sold − expenses. Not the cash net.', 'dash.recv': 'Due from customers', 'dash.pay': 'Due to suppliers',
       'dash.low': '{n} item(s) out of stock',
       'dash.lowMin': '{n} items are below their minimum', 'dash.lowFew': '{n} item(s) running low',
       'dash.quick': 'What now?', 'dash.newSale': 'Sales invoice', 'dash.newPurchase': 'Purchase invoice',
@@ -652,7 +653,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'home.recent': 'Recent entries', 'home.all': 'All',
       'home.noEntries': 'Nothing yet. Tap “Add income” or “Add expense” to start.',
       'home.owedToYou': 'Owed to you', 'home.youOwe': 'You owe',
-      'home.report': 'Month report', 'home.balance': 'Net',
+      'home.report': 'Month report', 'home.balance': 'Cash net',
       'entries.title': 'Cash log', 'entries.sub': 'Money in and out, month by month',
       'cash.invoicePay': 'Invoice payment', 'cash.purchasePay': 'Paid to supplier', 'cash.fromDoc': 'from the invoice',
       'reports.salesMonth': 'Sales this month', 'reports.purch': 'Purchases', 'reports.expenses': 'Expenses',
@@ -783,7 +784,8 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'debts.kindOwed': 'owed to you', 'debts.kindOwe': 'you owe',
       'debts.reminder': 'Hello {name}, a reminder about {amount} {cur} in our book. Let me know if anything looks off. Thanks.',
       'reports.title': 'Month report', 'reports.sub': 'Where the money went',
-      'reports.in': 'In', 'reports.out': 'Out', 'reports.net': 'Net',
+      'reports.in': 'In', 'reports.out': 'Out', 'reports.net': 'Cash net',
+      'reports.netHint': 'Cash net = money in minus money out. Not profit — profit is under Profit & loss below.',
       'reports.top': 'Biggest spending', 'reports.noData': 'No data this month.',
       'reports.days': 'Entries',
       'settings.title': 'Account',
@@ -2043,6 +2045,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
         <div class="v" style="color:var(--in)">${moneyPlain(s.credits)}</div>
       </button>` : ''}
     </div>
+    <div class="hint" style="margin:2px 4px 0">${t('dash.profitHint')}</div>
 
     ${overdue.length ? `<button class="alertrow late" data-route="debts">${icons.debts}<span>${t('debts.overdueAlert', { n: fmtNum(overdue.length) })}</span></button>` : ''}
     ${lowTxt ? `<button class="alertrow" data-route="items">${icons.box}<span>${lowTxt}</span></button>` : ''}
@@ -2180,11 +2183,12 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
         <div><div class="k">${t('reports.expenses')}</div><div class="v">${moneyPlain(Store.pnlMonth(ref).expenses)}</div></div>
       </div>
     </div>
-    <div class="card" style="display:flex;justify-content:space-between;padding:11px 14px;font-size:12.5px;font-weight:800">
-      <span style="color:var(--in)">${t('reports.collected')} ${moneyPlain(cash.in)}</span>
-      <span style="color:var(--out)">${t('reports.paid')} ${moneyPlain(cash.out)}</span>
-      <span>${t('reports.net')} ${moneyPlain(cash.net)}</span>
-    </div>`; })()}
+    <div class="card" style="display:flex;justify-content:space-between;gap:6px;padding:11px 12px;font-size:11.5px;font-weight:800">
+      <span style="color:var(--in);white-space:nowrap">${t('reports.collected')} ${moneyPlain(cash.in)}</span>
+      <span style="color:var(--out);white-space:nowrap">${t('reports.paid')} ${moneyPlain(cash.out)}</span>
+      <span style="white-space:nowrap">${t('reports.net')} ${moneyPlain(cash.net)}</span>
+    </div>
+    <div class="hint" style="margin:6px 4px 0">${t('reports.netHint')}</div>`; })()}
     <button class="speak" data-action="speak" data-kind="report">${icons.speaker} ${t('voice.listen')}</button>
     <h2 class="sect">${t('reports.top')}</h2>
     <div class="card">${rows || `<div class="empty">${t('reports.noData')}</div>`}</div>
