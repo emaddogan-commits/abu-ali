@@ -458,7 +458,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'dash.low': 'فيه {n} صنف خلص من المخزن',
       'dash.lowMin': 'فيه {n} صنف تحت الحد الأدنى', 'dash.lowFew': 'فيه {n} صنف قرب يخلص',
       'dash.quick': 'اعمل إيه؟', 'dash.newSale': 'فاتورة بيع', 'dash.newPurchase': 'فاتورة مشتريات',
-      'dash.newExpense': 'مصروف', 'dash.newDebt': 'دين جديد', 'dash.recent': 'آخر الفواتير',
+      'dash.newExpense': 'مصروف', 'dash.newWage': 'أجور', 'dash.newDebt': 'دين جديد', 'dash.recent': 'آخر الفواتير',
       'sales.title': 'المبيعات', 'sales.sub': 'فواتير البيع وعروض السعر',
       'sales.invoices': 'فواتير', 'sales.quotes': 'عروض سعر', 'sales.total': 'إجمالي', 'sales.open': 'باقي',
       'purchases.title': 'المشتريات', 'purchases.sub': 'فواتير الشراء بتزود المخزن',
@@ -489,6 +489,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'entry.what': 'الحركة', 'entry.today': 'النهاردة', 'entry.yesterday': 'امبارح',
       'method.cash': 'كاش', 'method.wallet': 'محفظة', 'method.bank': 'تحويل', 'method.card': 'فيزا',
       'cat.sale': 'مبيعات', 'cat.salary': 'مرتب', 'cat.side': 'شغل إضافي', 'cat.collect': 'تحصيل دين',
+      'cat.wages': 'أجور ومرتبات',
       'cat.goods': 'بضاعة', 'cat.transport': 'مواصلات', 'cat.food': 'أكل وشرب', 'cat.home': 'البيت',
       'cat.bills': 'كهربا ومياه', 'cat.maintenance': 'صيانة', 'cat.work': 'مصاريف شغل', 'cat.other': 'أخرى',
       'items.title': 'الأصناف والمخزن', 'items.sub': 'كل صنف بسعره وبضاعته — تختاره وانت بتسجّل الحركة',
@@ -504,6 +505,9 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'doc.invoice': 'فاتورة', 'doc.quote': 'عرض سعر', 'doc.newInvoice': 'فاتورة جديدة', 'doc.newQuote': 'عرض سعر جديد',
       'doc.none': 'لسه مفيش فواتير.', 'doc.customer': 'اسم العميل', 'doc.customerPh': 'مثال: ورشة النور',
       'doc.phone': 'تليفون العميل', 'doc.lines': 'البنود', 'doc.noLines': 'لسه مفيش بنود. ضيف بند.',
+      'doc.balanceNow': 'حسابه معاك دلوقتي', 'doc.oweHim': 'عليك له', 'doc.heOwes': 'عليه ليك',
+      'doc.carryBtn': 'ضيف رصيد سابق (مش مسجل)', 'doc.carryLine': 'رصيد سابق',
+      'doc.carryHint': 'لو الرصيد ده متسجل عندك في فاتورة قديمة، مش محتاج تضيفه — كارت المورد أو العميل بيجمعهم لوحده.',
       'doc.addLine': 'أضف بند', 'doc.stockCut': 'الكميات هتتخصم من المخزن لما تحفظ', 'doc.stockAdd': 'الكميات هتتضاف للمخزن لما تحفظ', 'doc.item': 'الصنف', 'doc.save': 'احفظ الفاتورة', 'doc.print': 'طباعة / PDF',
       'doc.wa': 'ابعت واتساب', 'doc.date': 'التاريخ', 'doc.foot': 'شكراً لتعاملكم معانا',
       'doc.myShop': 'محلي', 'doc.saved': 'اتحفظت', 'doc.needLines': 'ضيف بند واحد على الأقل', 'doc.all': 'كل الفواتير',
@@ -590,6 +594,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'debts.title': 'الديون', 'debts.sub': 'ليّه وعليّه — مين عليه ومين ليه',
       'debts.owed': 'ليّه (عند الناس)', 'debts.owe': 'عليّه (عليك)',
       'debts.add': 'دين جديد', 'debts.name': 'الاسم', 'debts.phone': 'التليفون',
+      'debts.pickPerson': 'أو اختار من عندك',
       'debts.amount': 'المبلغ', 'debts.paid': 'اتدفع', 'debts.remaining': 'الباقي',
       'debts.pay': 'سجّل دفعة', 'debts.payAmount': 'مبلغ الدفعة',
       'debts.remind': 'ابعت تذكير واتساب', 'debts.delete': 'حذف الدين',
@@ -628,7 +633,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'dash.low': '{n} item(s) out of stock',
       'dash.lowMin': '{n} items are below their minimum', 'dash.lowFew': '{n} item(s) running low',
       'dash.quick': 'What now?', 'dash.newSale': 'Sales invoice', 'dash.newPurchase': 'Purchase invoice',
-      'dash.newExpense': 'Expense', 'dash.newDebt': 'New debt', 'dash.recent': 'Latest invoices',
+      'dash.newExpense': 'Expense', 'dash.newWage': 'Wages', 'dash.newDebt': 'New debt', 'dash.recent': 'Latest invoices',
       'sales.title': 'Sales', 'sales.sub': 'Sales invoices and quotes',
       'sales.invoices': 'Invoices', 'sales.quotes': 'Quotes', 'sales.total': 'Total', 'sales.open': 'Open',
       'purchases.title': 'Purchases', 'purchases.sub': 'Purchase invoices add to stock',
@@ -659,6 +664,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'entry.what': 'Entry', 'entry.today': 'Today', 'entry.yesterday': 'Yesterday',
       'method.cash': 'Cash', 'method.wallet': 'Wallet', 'method.bank': 'Transfer', 'method.card': 'Card',
       'cat.sale': 'Sales', 'cat.salary': 'Salary', 'cat.side': 'Side work', 'cat.collect': 'Collecting a debt',
+      'cat.wages': 'Wages & salaries',
       'cat.goods': 'Stock', 'cat.transport': 'Transport', 'cat.food': 'Food', 'cat.home': 'Home',
       'cat.bills': 'Bills', 'cat.maintenance': 'Maintenance', 'cat.work': 'Work costs', 'cat.other': 'Other',
       'items.title': 'Items & stock', 'items.sub': 'Each item with its prices and stock — pick it when you log an entry',
@@ -674,6 +680,9 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'doc.invoice': 'Invoice', 'doc.quote': 'Quote', 'doc.newInvoice': 'New invoice', 'doc.newQuote': 'New quote',
       'doc.none': 'No documents yet.', 'doc.customer': 'Customer name', 'doc.customerPh': 'e.g. Al-Nour workshop',
       'doc.phone': 'Customer phone', 'doc.lines': 'Lines', 'doc.noLines': 'No lines yet. Add one.',
+      'doc.balanceNow': 'His balance with you now', 'doc.oweHim': 'you owe him', 'doc.heOwes': 'he owes you',
+      'doc.carryBtn': 'Add a previous balance (not recorded)', 'doc.carryLine': 'Previous balance',
+      'doc.carryHint': 'If that balance is already in an old invoice here, you do not need this: the person card adds them up.',
       'doc.addLine': 'Add line', 'doc.stockCut': 'Quantities will be deducted from stock on save', 'doc.stockAdd': 'Quantities will be added to stock on save', 'doc.item': 'Item', 'doc.save': 'Save', 'doc.print': 'Print / PDF',
       'doc.wa': 'Send on WhatsApp', 'doc.date': 'Date', 'doc.foot': 'Thank you for your business',
       'doc.myShop': 'My shop', 'doc.saved': 'Saved', 'doc.needLines': 'Add at least one line', 'doc.all': 'All documents',
@@ -760,6 +769,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       'debts.title': 'Debts', 'debts.sub': 'Who owes you, who you owe',
       'debts.owed': 'Owed to you', 'debts.owe': 'You owe',
       'debts.add': 'New debt', 'debts.name': 'Name', 'debts.phone': 'Phone',
+      'debts.pickPerson': 'Or pick from your list',
       'debts.amount': 'Amount', 'debts.paid': 'Paid', 'debts.remaining': 'Remaining',
       'debts.pay': 'Record payment', 'debts.payAmount': 'Payment amount',
       'debts.remind': 'WhatsApp reminder', 'debts.delete': 'Delete debt',
@@ -819,7 +829,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
   };
 
   const IN_CATS = ['sale', 'salary', 'side', 'collect', 'other'];
-  const OUT_CATS = ['goods', 'transport', 'food', 'home', 'bills', 'maintenance', 'work', 'other'];
+  const OUT_CATS = ['goods', 'wages', 'transport', 'food', 'home', 'bills', 'maintenance', 'work', 'other'];
 
   function fresh() {
     return {
@@ -2020,6 +2030,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
       <button data-action="doc-new" data-kind="invoice">${icons.sales} ${t('dash.newSale')}</button>
       <button data-action="doc-new" data-kind="purchase">${icons.cart} ${t('dash.newPurchase')}</button>
       <button data-action="entry-new" data-type="out">${icons.up} ${t('dash.newExpense')}</button>
+      <button data-action="entry-new" data-type="out" data-cat="wages">${icons.up} ${t('dash.newWage')}</button>
       <button data-action="debt-new" data-kind="owed">${icons.debts} ${t('dash.newDebt')}</button>
     </div>
 
@@ -2372,6 +2383,11 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
     });
     const title = isP ? t('doc.newPurchase') : (isQ ? t('doc.newQuote') : t('doc.newInvoice'));
     const people = Store.people().filter((p) => p.kind === (isP ? 'supplier' : 'customer'));
+    const pickP = d.personId ? Store.person(d.personId) : null;
+    const pickBal = pickP ? Store.personBalance(pickP.id) : 0;
+    const carryName = t('doc.carryLine');
+    const hasCarry = (d.lines || []).some((l) => (l.name || '').trim() === carryName);
+    const carryAmt = Math.abs(Math.round(pickBal * 100) / 100);
     const rows = (d.lines || []).map((l, i) => `<div class="listrow">
       <span class="l">${esc(l.name || '—')} <span style="color:var(--muted);font-weight:700">× ${fmtNum(l.qty)}</span></span>
       <span class="r" style="display:flex;align-items:center;gap:10px">${moneyPlain((+l.qty || 0) * (+l.price || 0))}
@@ -2389,6 +2405,11 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
           ${people.map((p) => `<button data-pick-person="${p.id}" class="${d.personId === p.id ? 'on' : ''}">${esc(p.name)}</button>`).join('')}
           <button class="addcat" data-action="person-new" data-kind="${isP ? 'supplier' : 'customer'}">+ ${t('people.add')}</button>
         </div></div>` : ''}
+      ${pickP && carryAmt > 0.004 ? `<div class="hint" style="margin:-2px 2px 10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <span>${t('doc.balanceNow')}: <b style="color:var(--ink)">${moneyPlain(carryAmt)}</b> ${isP ? (pickBal < 0 ? t('doc.oweHim') : t('doc.heOwes')) : (pickBal > 0 ? t('doc.heOwes') : t('doc.oweHim'))}</span>
+        ${hasCarry ? '' : `<button class="chip" data-action="doc-carry" data-amt="${carryAmt}">${t('doc.carryBtn')}</button>`}
+        ${hasCarry ? '' : `<div class="hint" style="flex-basis:100%;margin-top:2px">${t('doc.carryHint')}</div>`}
+      </div>` : ''}
       <div class="field"><label>${people.length ? t('doc.orTypeName') : (isP ? t('doc.supplier') : t('doc.customer'))}</label>
         <div class="numrow">
           <input type="text" id="doc-customer" value="${esc(d.customer || '')}" placeholder="${t('doc.customerPh')}" style="height:52px;font-size:16px;font-weight:700">
@@ -2788,6 +2809,10 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
         <button data-draft="kind" data-val="owed" class="${d.kind === 'owed' ? 'on' : ''}">${t('debts.owed')}</button>
         <button data-draft="kind" data-val="owe" class="${d.kind === 'owe' ? 'on' : ''}">${t('debts.owe')}</button>
       </div>
+      ${(() => { const ppl = Store.people(); return ppl.length ? `<div class="field"><label>${t('debts.pickPerson')}</label>
+        <div class="chips" style="flex-wrap:wrap;overflow:visible">
+          ${ppl.map((x) => `<button data-action="debt-pick" data-person="${x.id}" class="${d.personId === x.id ? 'on' : ''}">${esc(x.name)}</button>`).join('')}
+        </div></div>` : ''; })()}
       <div class="field"><label>${t('debts.name')}</label><input type="text" id="debt-name" data-draft-input="name" value="${esc(d.name)}" placeholder="${t('debts.name')}"></div>
       <div class="field"><label>${t('debts.phone')}</label><input type="tel" id="debt-phone" data-draft-input="phone" value="${esc(d.phone)}" placeholder="01xxxxxxxxx"></div>
       <div class="field"><label>${t('debts.amount')} (${curSym()})</label>
@@ -3214,7 +3239,7 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
   /* ---------------- actions ---------------- */
   function doAction(action, data) {
     switch (action) {
-      case 'entry-new': state.draft = emptyDraft(data.type || 'in'); return openSheet(UI.sheetEntry(state));
+      case 'entry-new': state.draft = emptyDraft(data.type || 'in'); if (data.cat) state.draft.cat = data.cat; return openSheet(UI.sheetEntry(state));
       case 'entry-save': return saveEntry();
       case 'entry-del': return deleteEntry(data.entry);
       case 'debt-new': {
@@ -3228,6 +3253,21 @@ html.desktop .topbar{padding-left:20px;padding-right:20px}
         return openSheet(UI.sheetNewDebt(state));
       }
       case 'debt-save': return saveDebt();
+      case 'debt-pick': {
+        const pp = Store.person(data.person);
+        if (!pp) return;
+        state.draft.personId = pp.id;
+        state.draft.name = pp.name;
+        state.draft.phone = pp.phone || '';
+        return openSheet(UI.sheetNewDebt(state));
+      }
+      case 'doc-carry': {
+        const amt = Math.max(0, +data.amt || 0);
+        if (!amt) return;
+        const dd = state.docDraft;
+        dd.lines = (dd.lines || []).concat([{ name: t('doc.carryLine'), qty: 1, price: amt, itemId: '' }]);
+        return render();
+      }
       case 'debt-pay': return payDebt(data.debt);
       case 'debt-del': return deleteDebt(data.debt);
       case 'debt-remind': return remindDebt(data.debt);
